@@ -1,0 +1,19 @@
+name: mini_app_metadata
+
+description: Metadata registry for mini apps - Single source of truth
+version: 1.0.0
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  yaml: "3.1.2"
+  path: "1.8.3"
+
+dev_dependencies:
+  test: "1.24.0"
+  lints: "3.0.0"
+
+executables:
+  generator: generator

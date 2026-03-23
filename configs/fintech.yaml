@@ -1,0 +1,6 @@
+id: fintech
+displayName: Fintech Mini App
+entrypoint: fintechEntrypoint
+library: package:fintech_app/entry.dart
+
+
